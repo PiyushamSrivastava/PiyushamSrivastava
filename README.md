@@ -38,8 +38,6 @@
 
 🔹 AI & ML Practice Projects
 
-🔹 Python Automation Projects
-
 🔹 Data Structures & Algorithms
 
 ---
