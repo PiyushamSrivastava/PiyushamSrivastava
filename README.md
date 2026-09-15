@@ -1,21 +1,21 @@
-# 👋 Hi, I'm Piyusham Srivastava
+<h1 align="center">Hi 👋, I'm Piyusham Srivastava</h1>
 
-### B.Tech CSE Student | AI & Machine Learning Enthusiast | Python Developer
+<h3 align="center">🚀 B.Tech CSE Student | AI & Machine Learning Enthusiast | Python Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+%7C+Machine+Learning+%7C+Python;Building+Practical+ML+Projects;Learning+DSA+and+Software+Development;Always+Learning+Something+New!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;AI+%7C+Machine+Learning+%7C+Python;Always+Learning+Something+New!;Building+Projects+One+Commit+at+a+Time." />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science & Engineering student
+- 🎓 B.Tech in Computer Science Engineering
 - 🤖 Interested in **Artificial Intelligence & Machine Learning**
-- 🐍 Building projects using **Python and Scikit-learn**
+- 🐍 Building practical projects using **Python**
 - 📊 Learning data preprocessing, feature engineering and model evaluation
 - 💻 Practicing **Data Structures & Algorithms in C++**
-- 🚀 Interested in building practical, real-world applications
+- 🚀 Exploring Open Source and building real-world applications
 
 ---
 
@@ -40,39 +40,44 @@
 
 ---
 
-## 🚀 Featured Projects
+## 📂 Featured Projects
 
 ### 🚆 Train ETA Prediction System
-Machine learning system for predicting train arrival delays at stations.
 
-- Built a regression-based ML model for train delay prediction
+- Developed a machine learning system for predicting train arrival delays
 - Performed data preprocessing and feature engineering
-- Implemented **Gradient Boosting**
-- Designed to provide station-wise ETA/delay predictions
+- Implemented **Gradient Boosting** for delay prediction
+- Designed for station-wise ETA/delay prediction
 
 ### 💳 Credit Card Fraud Detection
 
 - Built a classification model to detect fraudulent transactions
-- Applied data preprocessing and handled class imbalance using **SMOTE**
-- Compared classification algorithms using appropriate evaluation metrics
+- Applied preprocessing and **SMOTE** to handle class imbalance
+- Evaluated classification models using appropriate performance metrics
 
 ### ❤️ Heart Disease Prediction
 
-- Built a machine learning classification model for heart disease prediction
-- Performed data preprocessing and feature selection
+- Developed a machine learning classification model
+- Applied data preprocessing and feature selection
 - Experimented with Logistic Regression, Decision Tree and Random Forest
 
 ### 🏦 Loan Prediction
 
-- Developed a machine learning model for loan approval prediction
+- Built a machine learning model for loan approval prediction
 - Applied preprocessing and feature engineering
-- Experimented with classification algorithms including Random Forest and XGBoost
+- Experimented with Random Forest and XGBoost
+
+### 🧬 Cancer Cell Classification
+
+- Worked on image-based cancer cell classification
+- Performed dataset preparation and preprocessing
+- Built a binary classification pipeline using machine learning/deep learning techniques
 
 ---
 
-## 📜 Certification
+## 📜 Certifications
 
-- **Infosys Springboard — Learn AI with TensorFlow (2026)**
+- **Infosys Springboard — Learn AI with TensorFlow | 2026**
 
 ---
 
@@ -96,9 +101,25 @@ Machine learning system for predicting train arrival delays at stations.
 
 ---
 
+## 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PiyushamSrivastava&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=PiyushamSrivastava&theme=tokyonight&no-frame=true&margin-w=15"/>
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
-<p>
+<p align="center">
 <a href="https://github.com/PiyushamSrivastava">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
@@ -106,8 +127,4 @@ Machine learning system for predicting train arrival delays at stations.
 
 ---
 
-<p align="center">
-
-### ⭐ Code. Learn. Build. Repeat.
-
-</p>
+<h3 align="center">⭐ Code. Learn. Build. Repeat.</h3>
